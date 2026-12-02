@@ -1,6 +1,6 @@
 # Jobs-Puller
 
-Pulls every open AI and ML engineering job from about 1,000 US companies that sponsor H-1B visas, every hour. It scores each job against a profile and publishes a feed that a separate applier reads. It only finds jobs; it never applies.
+Pulls every open AI and ML engineering job from US companies that sponsor H-1B visas (about 430 job boards today, drawn from the top 2,000 sponsors), every hour. It scores each job against a profile and publishes a feed that a separate applier reads. It only finds jobs; it never applies.
 
 ## How it works
 
