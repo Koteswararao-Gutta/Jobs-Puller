@@ -19,6 +19,8 @@ from .store import Store, now
 
 log = logging.getLogger("jobs_puller")
 SOURCES = ["greenhouse", "lever", "ashby", "workday", "smartrecruiters", "amazon", "google", "microsoft", "apple"]
+# Seconds one company may take. Big-tech sites need many paged requests.
+TIMEOUTS = {"apple": 1200, "microsoft": 900, "google": 900, "amazon": 600, "workday": 600}
 LIGHT = ["job_id", "seq", "score", "title", "company", "location", "workplace", "country", "apply_url",
          "posted_at", "first_seen", "sponsorship", "seniority", "min_years", "clouds", "salary_min", "salary_max",
          "employment_type"]
@@ -43,7 +45,7 @@ async def _pull_one(http: Http, c: Company, m: Matcher, sem: asyncio.Semaphore):
     async with sem:
         t0 = time.monotonic()
         try:
-            raw = await asyncio.wait_for(ADAPTERS[c.ats](http, c, m.title_ok), timeout=300)
+            raw = await asyncio.wait_for(ADAPTERS[c.ats](http, c, m.title_ok), timeout=TIMEOUTS.get(c.ats, 300))
         except Exception as e:  # noqa: BLE001 - one company must never break the run
             return c, None, f"{type(e).__name__}: {e}", time.monotonic() - t0
         return c, raw, None, time.monotonic() - t0
