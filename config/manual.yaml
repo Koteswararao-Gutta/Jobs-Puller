@@ -1,0 +1,146 @@
+# Hand-picked AI-first and top tech companies (boards verified by discovery).
+# These are kept even if they are small H-1B filers. Add a line to include a company.
+- {name: Amazon, ats: amazon, slug: amazon, tier: 1}
+- {name: Anthropic, ats: greenhouse, slug: anthropic, tier: 1}
+- {name: OpenAI, ats: ashby, slug: openai, tier: 1}
+- {name: Scale AI, ats: greenhouse, slug: scaleai, tier: 1}
+- {name: Databricks, ats: greenhouse, slug: databricks, tier: 1}
+- {name: Perplexity, ats: ashby, slug: perplexity, tier: 1}
+- {name: Cohere, ats: ashby, slug: cohere, tier: 1}
+- {name: Character AI, ats: ashby, slug: character, tier: 1}
+- {name: Runway, ats: ashby, slug: runway, tier: 1}
+- {name: Harvey, ats: ashby, slug: harvey, tier: 1}
+- {name: Glean, ats: greenhouse, slug: gleanwork, tier: 1}
+- {name: Writer, ats: ashby, slug: writer, tier: 1}
+- {name: Notion, ats: ashby, slug: notion, tier: 1}
+- {name: Ramp, ats: ashby, slug: ramp, tier: 1}
+- {name: Brex, ats: greenhouse, slug: brex, tier: 1}
+- {name: Stripe, ats: greenhouse, slug: stripe, tier: 1}
+- {name: Plaid, ats: ashby, slug: plaid, tier: 1}
+- {name: Figma, ats: greenhouse, slug: figma, tier: 1}
+- {name: Airbnb, ats: greenhouse, slug: airbnb, tier: 1}
+- {name: Instacart, ats: greenhouse, slug: instacart, tier: 1}
+- {name: Lyft, ats: greenhouse, slug: lyft, tier: 1}
+- {name: Pinterest, ats: greenhouse, slug: pinterest, tier: 1}
+- {name: Reddit, ats: greenhouse, slug: reddit, tier: 1}
+- {name: Discord, ats: greenhouse, slug: discord, tier: 1}
+- {name: Dropbox, ats: greenhouse, slug: dropbox, tier: 1}
+- {name: Coinbase, ats: greenhouse, slug: coinbase, tier: 1}
+- {name: Robinhood, ats: greenhouse, slug: robinhood, tier: 1}
+- {name: Affirm, ats: greenhouse, slug: affirm, tier: 1}
+- {name: Chime, ats: greenhouse, slug: chime, tier: 1}
+- {name: SoFi, ats: greenhouse, slug: sofi, tier: 1}
+- {name: Datadog, ats: greenhouse, slug: datadog, tier: 1}
+- {name: Snowflake, ats: ashby, slug: snowflake, tier: 1}
+- {name: MongoDB, ats: greenhouse, slug: mongodb, tier: 1}
+- {name: Elastic, ats: greenhouse, slug: elastic, tier: 1}
+- {name: Cloudflare, ats: greenhouse, slug: cloudflare, tier: 1}
+- {name: Twilio, ats: greenhouse, slug: twilio, tier: 1}
+- {name: Okta, ats: greenhouse, slug: okta, tier: 1}
+- {name: Zscaler, ats: greenhouse, slug: zscaler, tier: 1}
+- {name: Palantir, ats: lever, slug: palantir, tier: 1}
+- {name: Samsara, ats: greenhouse, slug: samsara, tier: 1}
+- {name: Gusto, ats: greenhouse, slug: gusto, tier: 1}
+- {name: Asana, ats: greenhouse, slug: asana, tier: 1}
+- {name: GitLab, ats: greenhouse, slug: gitlab, tier: 1}
+- {name: Duolingo, ats: greenhouse, slug: duolingo, tier: 1}
+- {name: Roblox, ats: greenhouse, slug: roblox, tier: 1}
+- {name: Waymo, ats: greenhouse, slug: waymo, tier: 1}
+- {name: Nuro, ats: greenhouse, slug: nuro, tier: 1}
+- {name: Zoox, ats: lever, slug: zoox, tier: 1}
+- {name: Anyscale, ats: ashby, slug: anyscale, tier: 1}
+- {name: Modal, ats: ashby, slug: modal, tier: 1}
+- {name: Replit, ats: ashby, slug: replit, tier: 1}
+- {name: Vercel, ats: greenhouse, slug: vercel, tier: 1}
+- {name: Supabase, ats: ashby, slug: supabase, tier: 1}
+- {name: Pinecone, ats: ashby, slug: pinecone, tier: 1}
+- {name: Weaviate, ats: ashby, slug: weaviate, tier: 1}
+- {name: LangChain, ats: ashby, slug: langchain, tier: 1}
+- {name: LlamaIndex, ats: ashby, slug: llamaindex, tier: 1}
+- {name: Together AI, ats: greenhouse, slug: togetherai, tier: 1}
+- {name: Fireworks AI, ats: ashby, slug: fireworks, tier: 1}
+- {name: Baseten, ats: ashby, slug: baseten, tier: 1}
+- {name: Cerebras, ats: ashby, slug: cerebras, tier: 1}
+- {name: SambaNova, ats: greenhouse, slug: sambanovasystems, tier: 1}
+- {name: Lambda, ats: ashby, slug: lambda, tier: 1}
+- {name: CoreWeave, ats: greenhouse, slug: coreweave, tier: 1}
+- {name: Crusoe, ats: ashby, slug: crusoe, tier: 1}
+- {name: Sierra, ats: ashby, slug: sierra, tier: 1}
+- {name: Decagon, ats: ashby, slug: decagon, tier: 1}
+- {name: Cresta, ats: greenhouse, slug: cresta, tier: 1}
+- {name: Abridge, ats: ashby, slug: abridge, tier: 1}
+- {name: Komodo Health, ats: greenhouse, slug: komodohealth, tier: 1}
+- {name: Flatiron Health, ats: greenhouse, slug: flatironhealth, tier: 1}
+- {name: Oscar Health, ats: greenhouse, slug: oscar, tier: 1}
+- {name: Zocdoc, ats: greenhouse, slug: zocdoc, tier: 1}
+- {name: Headway, ats: ashby, slug: headway, tier: 1}
+- {name: Lyra Health, ats: lever, slug: lyrahealth, tier: 1}
+- {name: Ro, ats: lever, slug: ro, tier: 1}
+- {name: Hinge Health, ats: ashby, slug: hinge-health, tier: 1}
+- {name: Color Health, ats: ashby, slug: color-health, tier: 1}
+- {name: Benchling, ats: ashby, slug: benchling, tier: 1}
+- {name: Recursion, ats: greenhouse, slug: recursionpharmaceuticals, tier: 1}
+- {name: Insitro, ats: ashby, slug: insitro, tier: 1}
+- {name: Rad AI, ats: ashby, slug: radai, tier: 1}
+- {name: Ambience Healthcare, ats: ashby, slug: ambiencehealthcare, tier: 1}
+- {name: Nabla, ats: ashby, slug: nabla, tier: 1}
+- {name: Cohere Health, ats: greenhouse, slug: coherehealth, tier: 1}
+- {name: Pathos, ats: ashby, slug: pathos, tier: 1}
+- {name: Observe AI, ats: greenhouse, slug: observeai, tier: 1}
+- {name: Gong, ats: smartrecruiters, slug: gong, tier: 1}
+- {name: Outreach, ats: lever, slug: outreach, tier: 1}
+- {name: Lattice, ats: greenhouse, slug: lattice, tier: 1}
+- {name: Airtable, ats: greenhouse, slug: airtable, tier: 1}
+- {name: Miro, ats: ashby, slug: miro, tier: 1}
+- {name: Canva, ats: smartrecruiters, slug: canva, tier: 1}
+- {name: Faire, ats: greenhouse, slug: faire, tier: 1}
+- {name: DoorDash, ats: greenhouse, slug: doordashusa, tier: 1}
+- {name: Spotify, ats: lever, slug: spotify, tier: 1}
+- {name: Block, ats: greenhouse, slug: block, tier: 1}
+- {name: Toast, ats: greenhouse, slug: toast, tier: 1}
+- {name: Navan, ats: greenhouse, slug: tripactions, tier: 1}
+- {name: Mercury, ats: greenhouse, slug: mercury, tier: 1}
+- {name: Nubank, ats: ashby, slug: nubank, tier: 1}
+- {name: Klaviyo, ats: greenhouse, slug: klaviyo, tier: 1}
+- {name: Peloton, ats: greenhouse, slug: peloton, tier: 1}
+- {name: Squarespace, ats: greenhouse, slug: squarespace, tier: 1}
+- {name: Vanta, ats: ashby, slug: vanta, tier: 1}
+- {name: Drata, ats: ashby, slug: drata, tier: 1}
+- {name: Snyk, ats: ashby, slug: snyk, tier: 1}
+- {name: Wiz, ats: greenhouse, slug: wizinc, tier: 1}
+- {name: Abnormal Security, ats: greenhouse, slug: abnormalsecurity, tier: 1}
+- {name: Tanium, ats: greenhouse, slug: tanium, tier: 1}
+- {name: Verkada, ats: greenhouse, slug: verkada, tier: 1}
+- {name: Rubrik, ats: greenhouse, slug: rubrik, tier: 1}
+- {name: Pure Storage, ats: greenhouse, slug: purestorage, tier: 1}
+- {name: Fivetran, ats: greenhouse, slug: fivetran, tier: 1}
+- {name: Starburst, ats: greenhouse, slug: starburst, tier: 1}
+- {name: Sigma Computing, ats: greenhouse, slug: sigmacomputing, tier: 1}
+- {name: Hex, ats: ashby, slug: hex, tier: 1}
+- {name: Amplitude, ats: ashby, slug: amplitude, tier: 1}
+- {name: Mixpanel, ats: greenhouse, slug: mixpanel, tier: 1}
+- {name: Braze, ats: greenhouse, slug: braze, tier: 1}
+- {name: Iterable, ats: ashby, slug: iterable, tier: 1}
+- {name: Attentive, ats: greenhouse, slug: attentive, tier: 1}
+- {name: SpaceX, ats: greenhouse, slug: spacex, tier: 1}
+- {name: Thinking Machines, ats: ashby, slug: thinkingmachines, tier: 1}
+- {name: Magic, ats: ashby, slug: magic, tier: 1}
+- {name: Poolside, ats: ashby, slug: poolside, tier: 1}
+- {name: Cognition, ats: ashby, slug: cognition, tier: 1}
+- {name: Inflection AI, ats: greenhouse, slug: inflectionai, tier: 1}
+- {name: Reka, ats: ashby, slug: reka, tier: 1}
+- {name: Imbue, ats: greenhouse, slug: imbue, tier: 1}
+- {name: Liquid AI, ats: ashby, slug: liquid-ai, tier: 1}
+- {name: Physical Intelligence, ats: ashby, slug: physicalintelligence, tier: 1}
+- {name: Figure AI, ats: greenhouse, slug: figureai, tier: 1}
+- {name: Snorkel AI, ats: greenhouse, slug: snorkelai, tier: 1}
+- {name: Labelbox, ats: greenhouse, slug: labelbox, tier: 1}
+- {name: Arize AI, ats: greenhouse, slug: arizeai, tier: 1}
+- {name: Galileo, ats: greenhouse, slug: galileo, tier: 1}
+- {name: Patronus AI, ats: ashby, slug: patronus, tier: 1}
+- {name: Rogo, ats: ashby, slug: rogo, tier: 1}
+- {name: AlphaSense, ats: greenhouse, slug: alphasense, tier: 1}
+- {name: Jane Street, ats: greenhouse, slug: janestreet, tier: 1}
+- {name: Hudson River Trading, ats: greenhouse, slug: wehrtyou, tier: 1}
+- {name: Jump Trading, ats: greenhouse, slug: jumptrading, tier: 1}
+- {name: Point72, ats: greenhouse, slug: point72, tier: 1}

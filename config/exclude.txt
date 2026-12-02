@@ -1,0 +1,22 @@
+# Boards that discovery matched to the wrong employer (generic slugs). One `ats:slug` per line.
+lever:healthcare
+greenhouse:insight
+ashby:coralai
+greenhouse:cc
+greenhouse:engine
+greenhouse:known
+greenhouse:galaxy
+greenhouse:nexus
+greenhouse:seer
+ashby:phoenix
+greenhouse:squad
+ashby:genesis
+ashby:human
+ashby:pocket
+ashby:lotus
+ashby:odyssey
+lever:basis
+greenhouse:bold
+greenhouse:spotter
+greenhouse:hark
+smartrecruiters:uber

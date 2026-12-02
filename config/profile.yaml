@@ -38,7 +38,7 @@ titles:
     - '\b(designer|writer|editor|accountant|payroll|hr|people partner|executive assistant)\b'
     - '\b(hardware|asic|fpga|rtl|verification|physical design|analog|silicon|chip|firmware|mechanical|electrical|technician|thermal|packaging)\b'
     - '\b(phd|post-?doc|postdoctoral|research scientist|professor|lecturer|teacher|tutor|annotator|labeler|data labeling)\b'
-    - '\b(ai trainer|ai tutor|freelance)\b'
+    - '\b(ai trainer|ai tutor|freelance|curriculum|instructor|instructional|evangelist|advocate)\b'
 
 seniority:               # matched against the title
   staff: { pattern: '\b(staff|lead|architect|sr\.? staff)\b', points: -10 }

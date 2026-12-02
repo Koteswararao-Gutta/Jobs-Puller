@@ -1,0 +1,201 @@
+# Curated names for `python -m jobs_puller discover` (Name | slug guesses). Result goes to config/manual.yaml.
+Anthropic | anthropic
+OpenAI | openai
+Scale AI | scaleai
+Databricks | databricks
+Perplexity | perplexity, perplexityai
+Cohere | cohere
+Mistral AI | mistral
+Hugging Face | huggingface
+Character AI | character
+Runway | runwayml, runway
+Harvey | harvey
+Glean | gleanwork, glean
+Writer | writer
+Jasper | jasper
+Notion | notion
+Ramp | ramp
+Brex | brex
+Stripe | stripe
+Plaid | plaid
+Figma | figma
+Airbnb | airbnb
+Instacart | instacart
+Lyft | lyft
+Pinterest | pinterest
+Reddit | reddit
+Discord | discord
+Dropbox | dropbox
+Coinbase | coinbase
+Robinhood | robinhood
+Affirm | affirm
+Chime | chime
+SoFi | sofi
+Datadog | datadog
+Snowflake | snowflake, snowflakecomputing
+MongoDB | mongodb
+Elastic | elastic
+Confluent | confluent
+HashiCorp | hashicorp
+Cloudflare | cloudflare
+Twilio | twilio
+Okta | okta
+Zscaler | zscaler
+Palantir | palantir
+Anduril | anduril
+Samsara | samsara
+Rippling | rippling
+Gusto | gusto
+Deel | deel
+Asana | asana
+Atlassian | atlassian
+GitLab | gitlab
+Grammarly | grammarly
+Duolingo | duolingo
+Roblox | roblox
+Unity | unity
+Waymo | waymo
+Cruise | cruise
+Aurora | aurorainnovation, aurora
+Nuro | nuro
+Zoox | zoox
+Applied Intuition | appliedintuition
+Weights & Biases | wandb
+Anyscale | anyscale
+Modal | modal
+Replit | replit
+Vercel | vercel
+Supabase | supabase
+Pinecone | pinecone
+Weaviate | weaviate
+LangChain | langchain
+LlamaIndex | llamaindex
+Together AI | togetherai, together
+Fireworks AI | fireworksai
+Baseten | baseten
+Groq | groq
+Cerebras | cerebrassystems, cerebras
+SambaNova | sambanovasystems, sambanova
+Lambda | lambda, lambdalabs
+CoreWeave | coreweave
+Crusoe | crusoe
+Sierra | sierra
+Decagon | decagon
+Cresta | cresta
+Abridge | abridge
+Hippocratic AI | hippocraticai
+Tempus | tempus
+Komodo Health | komodohealth
+Flatiron Health | flatironhealth
+Oscar Health | oscar, oscarhealth
+Zocdoc | zocdoc
+Headway | headway
+Lyra Health | lyrahealth
+Spring Health | springhealth
+Cedar | cedar
+Ro | ro
+Hinge Health | hingehealth
+Color Health | color
+Benchling | benchling
+Recursion | recursionpharmaceuticals, recursion
+Insitro | insitro
+Rad AI | radai
+Ambience Healthcare | ambiencehealthcare
+Nabla | nabla
+Cohere Health | coherehealth
+Pathos | pathos
+Moveworks | moveworks
+Observe AI | observeai
+Uniphore | uniphore
+Gong | gong
+Clari | clari
+Outreach | outreach
+Highspot | highspot
+Lattice | lattice
+Retool | retool
+Airtable | airtable
+Miro | miro
+Canva | canva
+Faire | faire
+Whatnot | whatnot
+DoorDash | doordash, doordashusa
+Uber | uber
+Netflix | netflix
+Spotify | spotify
+Block | block
+Toast | toast
+Navan | navan, tripactions
+Mercury | mercury
+Nubank | nubank
+Klaviyo | klaviyo
+HubSpot | hubspot
+Wayfair | wayfair
+Chewy | chewy
+Peloton | peloton
+Squarespace | squarespace
+Vanta | vanta
+Drata | drata
+Snyk | snyk
+Wiz | wiz, wizinc
+Abnormal Security | abnormalsecurity
+Arctic Wolf | arcticwolf
+SentinelOne | sentinelone
+Tanium | tanium
+Verkada | verkada
+Rubrik | rubrik
+Cohesity | cohesity
+Nutanix | nutanix
+Pure Storage | purestorage
+Fivetran | fivetran
+dbt Labs | dbtlabsinc, dbtlabs
+Starburst | starburst
+Sigma Computing | sigmacomputing
+Hex | hex
+Amplitude | amplitude
+Mixpanel | mixpanel
+Braze | braze
+Iterable | iterable
+Attentive | attentive
+Faire | faire
+Tesla | tesla
+SpaceX | spacex
+xAI | xai
+Thinking Machines | thinkingmachines
+Safe Superintelligence | ssi
+Magic | magic
+Poolside | poolside
+Cognition | cognition
+Cursor | anysphere, cursor
+Sourcegraph | sourcegraph
+Codeium | codeium, windsurf
+Tabnine | tabnine
+Contextual AI | contextualai
+Adept | adept
+Inflection AI | inflectionai
+Reka | reka
+Imbue | imbue
+Liquid AI | liquidai
+Physical Intelligence | physicalintelligence
+Figure AI | figureai, figure
+Skild AI | skildai
+Covariant | covariant
+Snorkel AI | snorkelai
+Labelbox | labelbox
+Arize AI | arizeai
+Fiddler AI | fiddlerai
+Galileo | galileo, rungalileo
+Patronus AI | patronusai
+Credo AI | credoai
+Robust Intelligence | robustintelligence
+Hebbia | hebbia
+Rogo | rogo
+AlphaSense | alphasense
+Bloomberg | bloomberg
+Two Sigma | twosigma
+Citadel | citadel
+Jane Street | janestreet
+Hudson River Trading | hudsonrivertrading, wehrtyou
+DRW | drw
+Jump Trading | jumptrading
+Point72 | point72
+D. E. Shaw | deshaw
