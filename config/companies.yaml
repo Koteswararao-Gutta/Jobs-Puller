@@ -44,6 +44,26 @@
     transfer_lcas: 750
     median_wage: 181100
     h1b_dependent: 'no'
+- name: JPMorgan Chase
+  ats: oracle_hcm
+  slug: jpmc
+  host: jpmc.fa.oraclecloud.com
+  site: CX_1001
+  tier: 1
+  h1b: {}
+- name: Oracle
+  ats: oracle_hcm
+  slug: oracle
+  host: eeho.fa.us2.oraclecloud.com
+  site: CX_45001
+  tier: 1
+  h1b:
+    rank: 44
+    lca_count: 889
+    ai_lcas: 44
+    transfer_lcas: 405
+    median_wage: 142314
+    h1b_dependent: 'no'
 - name: Anthropic
   ats: greenhouse
   slug: anthropic
@@ -1382,6 +1402,260 @@
     ai_lcas: 18
     transfer_lcas: 35
     median_wage: 215000
+    h1b_dependent: 'no'
+- name: C3 AI
+  ats: greenhouse
+  slug: c3iot
+  tier: 1
+  h1b:
+    rank: 85
+    lca_count: 61
+    ai_lcas: 36
+    transfer_lcas: 5
+    median_wage: 170000
+    h1b_dependent: 'no'
+- name: Tinder
+  ats: lever
+  slug: matchgroup
+  tier: 2
+  h1b:
+    rank: 103
+    lca_count: 48
+    ai_lcas: 21
+    transfer_lcas: 14
+    median_wage: 177317
+    h1b_dependent: 'no'
+- name: Box
+  ats: greenhouse
+  slug: boxinc
+  tier: 2
+  h1b:
+    rank: 166
+    lca_count: 73
+    ai_lcas: 11
+    transfer_lcas: 35
+    median_wage: 187574
+    h1b_dependent: 'no'
+- name: Turing
+  ats: greenhouse
+  slug: turing
+  tier: 1
+  h1b:
+    rank: 174
+    lca_count: 22
+    ai_lcas: 8
+    transfer_lcas: 14
+    median_wage: 192796
+    h1b_dependent: 'no'
+- name: Hims & Hers
+  ats: ashby
+  slug: hims-and-hers
+  tier: 2
+  h1b: {}
+- name: Fetch Rewards
+  ats: greenhouse
+  slug: fetch
+  tier: 2
+  h1b:
+    rank: 255
+    lca_count: 46
+    ai_lcas: 10
+    transfer_lcas: 20
+    median_wage: 170000
+    h1b_dependent: 'no'
+- name: Woven by Toyota
+  ats: lever
+  slug: woven-by-toyota
+  tier: 2
+  h1b: {}
+- name: Axon
+  ats: greenhouse
+  slug: axon
+  tier: 2
+  h1b:
+    rank: 315
+    lca_count: 115
+    ai_lcas: 4
+    transfer_lcas: 47
+    median_wage: 162000
+    h1b_dependent: 'no'
+- name: Applied Intuition
+  ats: ashby
+  slug: applied
+  tier: 1
+  h1b:
+    rank: 366
+    lca_count: 78
+    ai_lcas: 1
+    transfer_lcas: 43
+    median_wage: 188720
+    h1b_dependent: 'no'
+- name: Upstart
+  ats: greenhouse
+  slug: upstart
+  tier: 2
+  h1b:
+    rank: 392
+    lca_count: 51
+    ai_lcas: 2
+    transfer_lcas: 23
+    median_wage: 204300
+    h1b_dependent: 'no'
+- name: DigitalOcean
+  ats: greenhouse
+  slug: digitalocean98
+  tier: 2
+  h1b:
+    rank: 393
+    lca_count: 34
+    ai_lcas: 4
+    transfer_lcas: 19
+    median_wage: 185350
+    h1b_dependent: 'no'
+- name: Motional
+  ats: greenhouse
+  slug: motional
+  tier: 2
+  h1b:
+    rank: 395
+    lca_count: 39
+    ai_lcas: 4
+    transfer_lcas: 18
+    median_wage: 190000
+    h1b_dependent: 'no'
+- name: Kraken
+  ats: ashby
+  slug: kraken.com
+  tier: 2
+  h1b: {}
+- name: Sunday Robotics
+  ats: ashby
+  slug: sunday
+  tier: 1
+  h1b:
+    rank: 106
+    lca_count: 11
+    ai_lcas: 3
+    transfer_lcas: 8
+    median_wage: 325000
+    h1b_dependent: 'no'
+- name: Wispr AI
+  ats: ashby
+  slug: wispr-flow
+  tier: 1
+  h1b:
+    rank: 239
+    lca_count: 6
+    ai_lcas: 2
+    transfer_lcas: 3
+    median_wage: 292500
+    h1b_dependent: 'no'
+- name: Metropolis
+  ats: greenhouse
+  slug: metropolis
+  tier: 2
+  h1b:
+    rank: 226
+    lca_count: 24
+    ai_lcas: 6
+    transfer_lcas: 18
+    median_wage: 203043
+    h1b_dependent: 'no'
+- name: Bill.com
+  ats: greenhouse
+  slug: billcom
+  tier: 2
+  h1b: {}
+- name: Liftoff Mobile
+  ats: greenhouse
+  slug: liftoff
+  tier: 2
+  h1b: {}
+- name: HoYoverse
+  ats: ashby
+  slug: hoyoverse
+  tier: 2
+  h1b: {}
+- name: Federato
+  ats: greenhouse
+  slug: federato
+  tier: 2
+  h1b:
+    rank: 323
+    lca_count: 8
+    ai_lcas: 6
+    transfer_lcas: 5
+    median_wage: 167500
+    h1b_dependent: 'no'
+- name: Alo
+  ats: greenhouse
+  slug: aloyoga
+  tier: 2
+  h1b:
+    rank: 222
+    lca_count: 21
+    ai_lcas: 5
+    transfer_lcas: 17
+    median_wage: 220000
+    h1b_dependent: 'no'
+- name: Chan Zuckerberg Initiative
+  ats: greenhouse
+  slug: chanzuckerberginitiative
+  tier: 2
+  h1b: {}
+- name: Eudia
+  ats: greenhouse
+  slug: eudia
+  tier: 1
+  h1b: {}
+- name: Datadirect Networks
+  ats: ashby
+  slug: ddn
+  tier: 2
+  h1b:
+    rank: 389
+    lca_count: 20
+    ai_lcas: 3
+    transfer_lcas: 16
+    median_wage: 211569
+    h1b_dependent: 'no'
+- name: Lucid Motors
+  ats: greenhouse
+  slug: lucidmotors
+  tier: 2
+  h1b: {}
+- name: HubSpot
+  ats: greenhouse
+  slug: hubspotjobs
+  tier: 2
+  h1b:
+    rank: 253
+    lca_count: 147
+    ai_lcas: 12
+    transfer_lcas: 26
+    median_wage: 157600
+    h1b_dependent: 'no'
+- name: Trade Desk
+  ats: greenhouse
+  slug: thetradedesk
+  tier: 2
+  h1b:
+    rank: 343
+    lca_count: 69
+    ai_lcas: 11
+    transfer_lcas: 15
+    median_wage: 151400
+    h1b_dependent: 'no'
+- name: Twitch
+  ats: greenhouse
+  slug: twitch
+  tier: 2
+  h1b:
+    rank: 282
+    lca_count: 46
+    ai_lcas: 9
+    transfer_lcas: 7
+    median_wage: 194085
     h1b_dependent: 'no'
 - name: Linkedin
   ats: lever

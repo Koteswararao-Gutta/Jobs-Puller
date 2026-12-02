@@ -1,0 +1,102 @@
+# Second-pass guesses for large sponsors (Name | slugs). Found boards were added to manual.yaml.
+C3 AI | c3iot, c3ai, c3-ai
+Hippocratic AI | hippocratic-ai, hippocraticai, hippocratic
+Mistral AI | mistral, mistralai, mistral-ai
+Tinder | tinder, matchgroup
+Whatnot | whatnot, whatnotinc
+Etsy | etsy, etsyinc
+Superhuman | superhuman, grammarly
+Box | boxinc, box
+Turing | turing, turingcom
+Scribd | scribd, everand
+Modular | modular, modularml
+Function Health | function-health, functionhealth
+Hims & Hers | hims, himsandhers, hims-and-hers
+Fetch Rewards | fetch, fetchrewards
+Quizlet | quizlet
+Woven by Toyota | woven-by-toyota, wovenbytoyota, woven
+EvenUp | evenup, evenuplaw
+Groq | groq, groqinc
+LiveRamp | liveramp
+StubHub | stubhub, stubhubholdings
+xAI | xai, x-ai
+Axon | axon
+Rokt | rokt
+Aircall | aircall
+Applied Intuition | appliedintuition, applied-intuition, applied
+Uniphore | uniphore, uniphoresoftware
+Upstart | upstart
+DigitalOcean | digitalocean, digitalocean98
+Motional | motional
+Kraken | kraken, kraken.com, payward
+Sunday Robotics | sunday, sundayrobotics, sunday-robotics
+Typical Set | typicalset, typical-set
+Cognichip | cognichip
+Reve AI | reve, reveai, reve-ai
+Wispr AI | wispr, wispr-flow, wisprflow, wisprai
+Chai Research | chai, chairesearch, chai-research
+Machinify | machinify
+Morpheus AI | morpheus, morpheusai
+Stryder | stryder
+Skwid | skwid
+Locally Compact | locallycompact
+Evenup | evenup
+Metropolis | metropolis, metropolistechnologies
+Bill.com | billcom, bill
+BlackLine | blackline
+Intapp | intapp
+Billgo | billgo
+Mitek Systems | miteksystems, mitek
+Liftoff Mobile | liftoff, liftoffmobile
+Proxima Beta | proximabeta
+Cognosphere | cognosphere, hoyoverse
+Sima Technologies | sima, simaai, sima-ai
+Federato | federato
+Smarter Technologies | smartertechnologies
+Therapymatch | therapymatch, headway
+Popcorn AI | popcorn, popcornai
+Nocap | nocap
+Defaked | defaked
+Gnau | gnau
+Alo | alo, aloyoga
+Walleye Capital | walleyecapital, walleye
+Balyasny | bambusdev, balyasny, balyasnyassetmanagement
+Chan Zuckerberg Biohub | czbiohub, chanzuckerbergbiohub
+Chan Zuckerberg Initiative | chanzuckerberginitiative, czi
+Keystone Strategy | keystonestrategy
+Cicero Technologies Eudia | eudia
+Datadirect Networks | ddn, datadirectnetworks
+Paycom | paycom
+Fetch | fetch
+Rivian | rivian, rivianautomotive
+Lucid Motors | lucidmotors, lucid
+Indeed | indeed
+HubSpot | hubspot, hubspotjobs
+Atlassian | atlassian
+Netflix | netflix
+Snap | snap, snapchat
+Unity | unity, unity3d
+Cruise | cruise, getcruise
+Zoom | zoom, zoomvideo
+Docusign | docusign
+Expedia | expedia, expediagroup
+Palo Alto Networks | paloaltonetworks
+Tesla | tesla, teslamotors
+Two Sigma | twosigma, two-sigma
+Citadel Securities | citadelsecurities, citadel
+D. E. Shaw | deshaw, deshawresearch
+Electronic Arts | ea, electronicarts
+Trade Desk | thetradedesk, tradedesk
+Akamai | akamai
+Shopify | shopify
+Nike | nike
+Synopsys | synopsys
+Red Hat | redhat
+Yahoo | yahoo, yahooinc
+Genentech | genentech, roche
+Twitch | twitch
+Credit Karma | creditkarma
+Annapurna Labs | annapurnalabs
+Liberty Mutual | libertymutual
+Bloomberg | bloomberg, bloomberglp
+Intuit | intuit

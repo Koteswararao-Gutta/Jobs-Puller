@@ -28,11 +28,12 @@ config/manual.yaml        ← hand-picked AI companies
 | Google | results pages with embedded job data | about 20 pages |
 | Microsoft | `apply.careers.microsoft.com/api/pcsx` | searches + 1 per matching job |
 | Apple | search and detail pages with embedded data | searches + 1 per matching job |
+| Oracle HCM (JPMorgan, Oracle) | `{tenant}.fa.oraclecloud.com/hcmRestApi/.../recruitingCEJobRequisitions` | searches + 1 per matching US job |
 
 ## Known limits
 
 - **Workday** (NVIDIA, Salesforce, Adobe, Intel, banks and others) returns HTTP 429 to cloud and GitHub Actions IP addresses, so the hourly job skips it. The adapter works from a normal home connection: `python -m jobs_puller run --companies config/workday.yaml`.
-- **Meta** returns HTTP 429 to cloud IP addresses, so it is not covered. Google, Microsoft and Apple have their own adapters.
+- **Meta** (429) and **Netflix** (403) refuse cloud IP addresses, so they are not covered. Google, Microsoft, Apple, JPMorgan and Oracle have their own adapters.
 
 ## Matching (`config/profile.yaml`)
 

@@ -18,9 +18,9 @@ from .models import Company, Job
 from .store import Store, now
 
 log = logging.getLogger("jobs_puller")
-SOURCES = ["greenhouse", "lever", "ashby", "workday", "smartrecruiters", "amazon", "google", "microsoft", "apple"]
+SOURCES = ["greenhouse", "lever", "ashby", "workday", "smartrecruiters", "amazon", "google", "microsoft", "apple", "oracle_hcm"]
 # Seconds one company may take. Big-tech sites need many paged requests.
-TIMEOUTS = {"apple": 1200, "microsoft": 900, "google": 900, "amazon": 600, "workday": 600}
+TIMEOUTS = {"oracle_hcm": 900, "apple": 1200, "microsoft": 900, "google": 900, "amazon": 600, "workday": 600}
 LIGHT = ["job_id", "seq", "score", "title", "company", "location", "workplace", "country", "apply_url",
          "posted_at", "first_seen", "sponsorship", "seniority", "min_years", "clouds", "salary_min", "salary_max",
          "employment_type"]

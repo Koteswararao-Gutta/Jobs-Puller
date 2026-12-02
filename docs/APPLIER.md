@@ -37,7 +37,7 @@ SELECT status FROM jobs WHERE job_id = :job_id;   -- 'open' | 'closed'
 |---|---|
 | `job_id` | Stable id: hash of source, company and the ATS's own id. Use it as your key. |
 | `seq` | Increasing integer, assigned when a job is first seen or reopens. Use it as your cursor. |
-| `source` | greenhouse, lever, ashby, workday, smartrecruiters, amazon, google, microsoft, apple |
+| `source` | greenhouse, lever, ashby, workday, smartrecruiters, amazon, google, microsoft, apple, oracle_hcm |
 | `apply_url` | Where to apply (the ATS application page when it has one) |
 | `job_url` | The posting page |
 | `score` | 0 to 100 fit score; `score_reasons` (JSON) explains it |
@@ -57,7 +57,7 @@ SELECT status FROM jobs WHERE job_id = :job_id;   -- 'open' | 'closed'
 | `feed/new.json` | Jobs that were new or reopened in the last run, with full details. Good enough if you poll every hour without missing runs. |
 | `feed/closed.json` | `job_id`s closed in the last run |
 | `feed/open.jsonl.gz` | Every open job, one JSON object per line |
-| `by_source/{greenhouse,lever,ashby,workday,smartrecruiters,amazon,google,microsoft,apple}.json` | Open jobs per platform, without descriptions |
+| `by_source/{greenhouse,lever,ashby,workday,smartrecruiters,amazon,google,microsoft,apple,oracle_hcm}.json` | Open jobs per platform, without descriptions |
 | `health.json` | Last run's stats and the boards that failed |
 | `README.md` | Human summary with the top 100 jobs |
 
