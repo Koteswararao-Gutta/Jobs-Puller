@@ -1,0 +1,71 @@
+name: refresh-companies
+
+# Monthly: re-rank H-1B sponsors from the newest four quarters of DOL LCA data,
+# rediscover their job boards, and rebuild config/companies.yaml.
+on:
+  schedule:
+    - cron: "41 9 3 * *"      # 3rd of each month, 09:41 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-companies
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt -r requirements-h1b.txt
+
+      - name: Download the newest four LCA quarters
+        run: |
+          mkdir -p lca
+          python - <<'EOF'
+          import re, urllib.request
+          html = urllib.request.urlopen("https://www.dol.gov/agencies/eta/foreign-labor/performance").read().decode()
+          found = {}
+          for u in re.findall(r'href="([^"]*LCA_Disclosure_Data_FY(\d{4})_Q([1-4])\.xlsx)"', html):
+              url, fy, q = u
+              found[(int(fy), int(q))] = url if url.startswith("http") else "https://www.dol.gov" + url
+          with open("lca/urls.txt", "w") as f:
+              for k in sorted(found)[-4:]:
+                  f.write(found[k] + "\n")
+          EOF
+          cat lca/urls.txt
+          while read -r u; do curl -sfL --retry 3 -o "lca/$(basename "$u")" "$u"; done < lca/urls.txt
+          ls -la lca
+
+      - name: Rank sponsors
+        run: python -m jobs_puller h1b lca/*.xlsx --out config/h1b_employers.csv
+
+      - name: Discover job boards for the top 2000 sponsors
+        run: |
+          python - <<'EOF'
+          import csv
+          rows = list(csv.DictReader(open("config/h1b_employers.csv")))[:2000]
+          with open("names.txt", "w") as f:
+              f.writelines(r["key"].title() + "\n" for r in rows)
+          EOF
+          python -m jobs_puller discover names.txt --out config/discovered.yaml
+
+      - name: Build companies.yaml
+        run: python -m jobs_puller companies
+
+      - name: Commit
+        run: |
+          git config user.name "jobs-puller-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add config/h1b_employers.csv config/discovered.yaml config/companies.yaml
+          git diff --cached --quiet || git commit -m "Refresh H-1B ranking and company boards"
+          git push

@@ -1,0 +1,37 @@
+# Large H-1B sponsors on Workday. slug = Workday tenant, site = career site id.
+# host may be left out: the adapter tries the usual wdN hosts and health.json shows any it cannot find.
+# Added from public career-site URLs; confirmed or fixed after the first GitHub Actions run.
+- {name: NVIDIA, ats: workday, slug: nvidia, site: NVIDIAExternalCareerSite, host: nvidia.wd5.myworkdayjobs.com, tier: 1}
+- {name: Salesforce, ats: workday, slug: salesforce, site: External_Career_Site, host: salesforce.wd12.myworkdayjobs.com, tier: 1}
+- {name: Adobe, ats: workday, slug: adobe, site: external_experienced, tier: 1}
+- {name: Intel, ats: workday, slug: intel, site: External, tier: 1}
+- {name: PayPal, ats: workday, slug: paypal, site: jobs, tier: 1}
+- {name: Walmart, ats: workday, slug: walmart, site: WalmartExternal, tier: 1}
+- {name: Capital One, ats: workday, slug: capitalone, site: Capital_One, tier: 1}
+- {name: Mastercard, ats: workday, slug: mastercard, site: CorporateCareers, tier: 1}
+- {name: Dell, ats: workday, slug: dell, site: External, tier: 2}
+- {name: HP, ats: workday, slug: hp, site: ExternalCareerSite, tier: 2}
+- {name: Qualcomm, ats: workday, slug: qualcomm, site: External, tier: 1}
+- {name: Workday, ats: workday, slug: workday, site: Workday, tier: 1}
+- {name: Bank of America, ats: workday, slug: ghr, site: Lateral-US, tier: 1}
+- {name: Target, ats: workday, slug: target, site: targetcareers, tier: 2}
+- {name: CVS Health, ats: workday, slug: cvshealth, site: CVS_Health_Careers, tier: 1}
+- {name: Fidelity, ats: workday, slug: fmr, site: FidelityCareers, tier: 1}
+- {name: Accenture, ats: workday, slug: accenture, site: AccentureCareers, tier: 2}
+- {name: Boeing, ats: workday, slug: boeing, site: EXTERNAL_CAREERS, tier: 2}
+- {name: Comcast, ats: workday, slug: comcast, site: Comcast_Careers, tier: 2}
+- {name: Disney, ats: workday, slug: disney, site: disneycareer, tier: 2}
+- {name: Autodesk, ats: workday, slug: autodesk, site: Ext, tier: 1}
+- {name: Motorola Solutions, ats: workday, slug: motorolasolutions, site: Careers, tier: 2}
+- {name: CrowdStrike, ats: workday, slug: crowdstrike, site: crowdstrikecareers, tier: 1}
+- {name: Broadcom, ats: workday, slug: broadcom, site: External_Career, tier: 2}
+- {name: Micron, ats: workday, slug: micron, site: External, tier: 2}
+- {name: Thomson Reuters, ats: workday, slug: thomsonreuters, site: External_Career_Site, tier: 2}
+- {name: Humana, ats: workday, slug: humana, site: Humana_External_Career_Site, tier: 2}
+- {name: BlackRock, ats: workday, slug: blackrock, site: BlackRock_Professional, tier: 1}
+- {name: Equinix, ats: workday, slug: equinix, site: External, tier: 2}
+- {name: Zillow, ats: workday, slug: zillow, site: Zillow_Group_External, tier: 2}
+- {name: AMD, ats: workday, slug: amd, site: External, tier: 1}
+- {name: McKesson, ats: workday, slug: mckesson, site: External_Careers, tier: 2}
+- {name: Elevance Health, ats: workday, slug: elevancehealth, site: ANT, tier: 2}
+- {name: Visa (Workday), ats: workday, slug: visa, site: Visa, tier: 1}

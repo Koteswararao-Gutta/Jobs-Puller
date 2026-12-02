@@ -1,0 +1,153 @@
+# What counts as a matching job. Generic AI/ML engineer profile, no personal data.
+# Edit freely: every hourly run re-scores everything it pulls.
+
+min_score: 40            # jobs below this are not stored
+needs_sponsorship: true  # H-1B holder needing a transfer: flag jobs that refuse sponsorship
+years_experience: 5      # used to penalise roles asking for far more
+
+titles:
+  # regexes, matched case-insensitively against the job title
+  strong:                # +50
+    - '\b(ai|a\.i\.|gen ?ai|generative ai|artificial intelligence)\b.*\b(engineer|developer|builder|specialist)\b'
+    - '\b(engineer|developer)\b.*\b(ai|gen ?ai|generative ai|artificial intelligence)\b'
+    - '\b(machine learning|ml)\b.*\b(engineer|developer)\b'
+    - '\b(engineer|developer)\b.*\b(machine learning|ml)\b'
+    - '\b(ml ?ops|llm ?ops|ai ?ops)\b'
+    - '\bllms?\b'
+    - '\bagentic\b|\bai agents?\b|\bagents? engineer'
+    - '\b(applied ai|ai/ml|ml/ai|aiml)\b'
+    - '\bforward deployed\b.*\b(engineer|ai)\b'
+    - '\b(nlp|rag)\b.*\bengineer'
+  good:                  # +35
+    - '\b(ai|ml|machine learning)\b.*\b(platform|infrastructure|infra|systems?|solutions?)\b'
+    - '\b(research engineer|applied scientist|machine learning scientist)\b'
+    - '\bai\b.*\b(evaluation|evals?|safety|security|quality)\b'
+    - '\b(conversational ai|computer vision|deep learning)\b'
+    - '\bml\b'
+    - '\b(artificial intelligence|machine learning|generative)\b'
+  weak:                  # +15, must earn the rest from the description
+    - '\bsoftware (engineer|developer)\b'
+    - '\b(backend|back-end|full ?stack|platform|python) engineer\b'
+    - '\bdata scientist\b'
+    - '\bsolutions? (engineer|architect)\b'
+  exclude:
+    - '\b(intern|internship|co-?op|apprentice|new grad|university grad|graduate program|student|summer 20\d\d)\b'
+    - '\b(director|vp|vice president|head of|chief|cto|principal|distinguished|fellow)\b'
+    - '\b(manager|mgr)\b'
+    - '\b(recruiter|recruiting|sourcer|talent|sales|account executive|account manager|marketing|counsel|attorney|legal|paralegal)\b'
+    - '\b(designer|writer|editor|accountant|payroll|hr|people partner|executive assistant)\b'
+    - '\b(hardware|asic|fpga|rtl|verification|physical design|analog|silicon|chip|firmware|mechanical|electrical|technician|thermal|packaging)\b'
+    - '\b(phd|post-?doc|postdoctoral|research scientist|professor|lecturer|teacher|tutor|annotator|labeler|data labeling)\b'
+    - '\b(ai trainer|ai tutor|freelance)\b'
+
+seniority:               # matched against the title
+  staff: { pattern: '\b(staff|lead|architect|sr\.? staff)\b', points: -10 }
+  senior: { pattern: '\b(senior|sr\.?|ii|iii|2|3|mid|intermediate)\b', points: 5 }
+  junior: { pattern: '\b(junior|jr\.?|entry|associate|i)\b$|\b(junior|jr\.?|entry[- ]level)\b', points: -5 }
+
+skills:                  # keyword -> points when found in the description (capped at skills_cap)
+  skills_cap: 35
+  weights:
+    'llm': 3
+    'large language model': 3
+    'generative ai': 3
+    'genai': 3
+    'rag': 3
+    'retrieval-augmented': 3
+    'retrieval augmented': 3
+    'agentic': 3
+    'ai agents': 3
+    'multi-agent': 3
+    'langgraph': 3
+    'langchain': 3
+    'llamaindex': 2
+    'bedrock': 3
+    'sagemaker': 2
+    'claude': 2
+    'openai': 2
+    'anthropic': 2
+    'prompt engineering': 2
+    'tool calling': 2
+    'function calling': 2
+    'mcp': 2
+    'model context protocol': 2
+    'vector database': 2
+    'vector search': 2
+    'embeddings': 2
+    'opensearch': 2
+    'pinecone': 1
+    'pgvector': 1
+    'reranking': 2
+    'hybrid search': 2
+    'evaluation': 1
+    'evals': 2
+    'ragas': 3
+    'deepeval': 3
+    'promptfoo': 3
+    'llm-as-a-judge': 2
+    'guardrails': 2
+    'red team': 2
+    'responsible ai': 1
+    'langfuse': 2
+    'fine-tun*': 2   # trailing * = prefix match
+    'pytorch': 2
+    'hugging face': 2
+    'transformers': 2
+    'scikit-learn': 1
+    'xgboost': 1
+    'mlflow': 2
+    'airflow': 1
+    'mlops': 2
+    'model deployment': 1
+    'model monitoring': 1
+    'drift': 1
+    'python': 2
+    'fastapi': 2
+    'sql': 1
+    'pyspark': 1
+    'spark': 1
+    'aws': 2
+    'lambda': 1
+    'ecs': 1
+    'docker': 1
+    'terraform': 1
+    'ci/cd': 1
+    'github actions': 1
+    'nlp': 1
+    'pydantic': 2
+    'salesforce': 1
+    'agentforce': 3
+    'hipaa': 1
+
+domains:                 # +5 once if any found
+  points: 5
+  keywords: ['healthcare', 'health care', 'clinical', 'patient', 'pharma', 'hipaa', 'payer', 'insurance',
+             'bank', 'banking', 'financial services', 'fintech', 'payments']
+
+sponsorship:
+  blocked:
+    - '(unable|not able|cannot|can ?not|can''t|will not|won''t|do(es)? not|are not able)( to)? (offer|provide|sponsor|support|consider)[^.]{0,60}(visa|sponsor|h-?1b|work authori[sz]ation)'
+    - '\b(no|without) (visa |h-?1b |immigration |employment )?sponsorship\b'
+    - 'sponsorship (is |will )?(not|n''t) (be )?(available|offered|provided|possible|supported)'
+    - 'not (be )?eligible for (visa |immigration )?sponsorship'
+    - 'authori[sz]ed to work in the (u\.?s\.?|united states)[^.]{0,40}without[^.]{0,40}sponsorship'
+    - 'without (the )?(need|requirement) (for|of) (current or future |future )?(visa |employer )?sponsorship'
+    - '\bmust be (a )?(u\.?s\.? citizen|united states citizen|us person)'
+    - '\b(u\.?s\.?|united states) citizenship (is )?required'
+    - '\b(us |u\.s\. )?citizens? only\b'
+    - '\b(usc|us citizen)s?( or|/| and) (gc|green card)'
+    - '\bgreen card holders? only\b'
+    - '\b(security|secret|ts/sci|top secret|public trust) clearance\b'
+    - '\bactive clearance\b'
+    - '\bitar\b'
+  ok:
+    - '\bvisa sponsorship (is )?(available|offered|provided)'
+    - '\bwe (do|will|can) sponsor\b'
+    - '\bh-?1b (transfer|sponsorship)s? (is |are )?(available|welcome|accepted|considered|supported)'
+    - '\bopen to (visa )?sponsorship\b'
+    - '\bsponsorship (is )?available\b'
+
+clouds:
+  aws: '\baws\b|amazon web services|\bsagemaker\b|\bbedrock\b'
+  gcp: '\bgcp\b|google cloud|vertex ai|\bbigquery\b'
+  azure: '\bazure\b'
