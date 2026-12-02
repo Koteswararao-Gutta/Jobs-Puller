@@ -10,7 +10,7 @@ def main(argv=None):
     p = argparse.ArgumentParser(prog="jobs_puller")
     sub = p.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("run", help="pull all companies, update data/")
-    r.add_argument("--companies", default="config/companies.yaml,config/workday.yaml")
+    r.add_argument("--companies", default="config/companies.yaml")
     r.add_argument("--profile", default="config/profile.yaml")
     r.add_argument("--out", default="data")
     r.add_argument("--only", help="comma list of ATS names or company names")

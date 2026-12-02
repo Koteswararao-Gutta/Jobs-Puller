@@ -7,7 +7,7 @@ Pulls every open AI and ML engineering job from about 1,000 US companies that sp
 ```
 config/h1b_employers.csv  ← DOL LCA data, ranked (monthly workflow)
 config/companies.yaml     ← sponsors whose Greenhouse / Lever / Ashby / SmartRecruiters board was found
-config/workday.yaml       ← large sponsors on Workday
+config/workday.yaml       ← large sponsors on Workday (not pulled from the cloud, see below)
 config/manual.yaml        ← hand-picked AI companies
             │
             ▼  hourly GitHub Action (pull-jobs.yml)
@@ -25,6 +25,11 @@ config/manual.yaml        ← hand-picked AI companies
 | SmartRecruiters | `api.smartrecruiters.com/v1/companies/{slug}/postings` | 1 + 1 per matching job |
 | Workday | `{tenant}.wdN.myworkdayjobs.com/wday/cxs/{tenant}/{site}/jobs` | a few searches + 1 per matching job |
 | Amazon | `amazon.jobs/en/search.json` | about 20 searches |
+
+## Known limits
+
+- **Workday** (NVIDIA, Salesforce, Adobe, Intel, banks and others) returns HTTP 429 to cloud and GitHub Actions IP addresses, so the hourly job skips it. The adapter works from a normal home connection: `python -m jobs_puller run --companies config/workday.yaml`.
+- **Google, Microsoft, Apple and Meta** run their own career sites, so they need custom adapters (not built yet).
 
 ## Matching (`config/profile.yaml`)
 

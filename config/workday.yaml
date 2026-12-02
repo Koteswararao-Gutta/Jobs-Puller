@@ -1,6 +1,7 @@
-# Large H-1B sponsors on Workday. slug = Workday tenant, site = career site id.
-# host may be left out: the adapter tries the usual wdN hosts and health.json shows any it cannot find.
-# Added from public career-site URLs; confirmed or fixed after the first GitHub Actions run.
+# Large H-1B sponsors on Workday. NOT pulled by default: Workday answers 429 to cloud and
+# GitHub Actions IP ranges (tested 2026-12-02). Run from a home connection with
+#   python -m jobs_puller run --companies config/workday.yaml
+# slug = Workday tenant, site = career site id; host may be left out (the adapter tries wd1..wd501).
 - {name: NVIDIA, ats: workday, slug: nvidia, site: NVIDIAExternalCareerSite, host: nvidia.wd5.myworkdayjobs.com, tier: 1}
 - {name: Salesforce, ats: workday, slug: salesforce, site: External_Career_Site, host: salesforce.wd12.myworkdayjobs.com, tier: 1}
 - {name: Adobe, ats: workday, slug: adobe, site: external_experienced, tier: 1}

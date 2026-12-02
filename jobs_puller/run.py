@@ -56,7 +56,7 @@ async def pull(companies: list[Company], m: Matcher, concurrency: int = 48):
         return res, dict(http.stats)
 
 
-def run(companies_path="config/companies.yaml,config/workday.yaml", profile_path="config/profile.yaml", out="data",
+def run(companies_path="config/companies.yaml", profile_path="config/profile.yaml", out="data",
         only: str | None = None, limit: int | None = None) -> dict:
     started, t0 = now(), time.monotonic()
     m = Matcher(profile_path)
