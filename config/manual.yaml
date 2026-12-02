@@ -1,6 +1,9 @@
 # Hand-picked AI-first and top tech companies (boards verified by discovery).
 # These are kept even if they are small H-1B filers. Add a line to include a company.
 - {name: Amazon, ats: amazon, slug: amazon, tier: 1}
+- {name: Google, ats: google, slug: google, tier: 1}
+- {name: Microsoft, ats: microsoft, slug: microsoft, tier: 1}
+- {name: Apple, ats: apple, slug: apple, tier: 1}
 - {name: Anthropic, ats: greenhouse, slug: anthropic, tier: 1}
 - {name: OpenAI, ats: ashby, slug: openai, tier: 1}
 - {name: Scale AI, ats: greenhouse, slug: scaleai, tier: 1}

@@ -25,11 +25,14 @@ config/manual.yaml        ← hand-picked AI companies
 | SmartRecruiters | `api.smartrecruiters.com/v1/companies/{slug}/postings` | 1 + 1 per matching job |
 | Workday | `{tenant}.wdN.myworkdayjobs.com/wday/cxs/{tenant}/{site}/jobs` | a few searches + 1 per matching job |
 | Amazon | `amazon.jobs/en/search.json` | about 20 searches |
+| Google | results pages with embedded job data | about 20 pages |
+| Microsoft | `apply.careers.microsoft.com/api/pcsx` | searches + 1 per matching job |
+| Apple | search and detail pages with embedded data | searches + 1 per matching job |
 
 ## Known limits
 
 - **Workday** (NVIDIA, Salesforce, Adobe, Intel, banks and others) returns HTTP 429 to cloud and GitHub Actions IP addresses, so the hourly job skips it. The adapter works from a normal home connection: `python -m jobs_puller run --companies config/workday.yaml`.
-- **Google, Microsoft, Apple and Meta** run their own career sites, so they need custom adapters (not built yet).
+- **Meta** returns HTTP 429 to cloud IP addresses, so it is not covered. Google, Microsoft and Apple have their own adapters.
 
 ## Matching (`config/profile.yaml`)
 

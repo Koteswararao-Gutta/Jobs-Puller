@@ -18,7 +18,7 @@ from .models import Company, Job
 from .store import Store, now
 
 log = logging.getLogger("jobs_puller")
-SOURCES = ["greenhouse", "lever", "ashby", "workday", "smartrecruiters", "amazon"]
+SOURCES = ["greenhouse", "lever", "ashby", "workday", "smartrecruiters", "amazon", "google", "microsoft", "apple"]
 LIGHT = ["job_id", "seq", "score", "title", "company", "location", "workplace", "country", "apply_url",
          "posted_at", "first_seen", "sponsorship", "seniority", "min_years", "clouds", "salary_min", "salary_max",
          "employment_type"]

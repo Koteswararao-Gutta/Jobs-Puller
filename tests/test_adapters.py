@@ -58,3 +58,25 @@ def test_ashby_filters_title_and_unlisted():
     jobs = run(ashby.fetch(FakeHttp(payload), Company("X", "ashby", "x"), title_ok=lambda t: "AI" in t))
     assert [j.source_id for j in jobs] == ["1"]
     assert jobs[0].country == "US" and jobs[0].workplace == "remote" and jobs[0].salary_min == 100000
+
+
+def test_google_parse_page():
+    from jobs_puller.adapters import google
+    row = ["123", "ML Engineer, Search", "https://apply/123", [None, "<li>Build models</li>"],
+           [None, "<li>5 years of experience</li>"], "co", None, "Google", "en-US",
+           [["Mountain View, CA, USA", [], "Mountain View", None, "CA", "US"]], [None, "<p>About</p>"], [2],
+           [1795158483, 0]]
+    html = ("<script>AF_initDataCallback({key: 'ds:1', hash: '2', data:" + __import__("json").dumps([[row], None, 1, 20])
+            + ", sideChannel: {}});</script>")
+    rows, total = google.parse_page(html)
+    j = google.to_job(rows[0])
+    assert total == 1 and j.source_id == "123" and j.country == "US" and j.location == "Mountain View, CA, USA"
+    assert "Build models" in j.description and j.job_url.endswith("/123-ml-engineer-search")
+
+
+def test_apple_hydration():
+    from jobs_puller.adapters import apple
+    import json
+    inner = json.dumps({"loaderData": {"search": {"totalRecords": 1, "searchResults": [{"positionId": "9"}]}}})
+    html = "window.__staticRouterHydrationData = JSON.parse(" + json.dumps(inner) + ");"
+    assert apple.hydration(html)["search"]["searchResults"][0]["positionId"] == "9"

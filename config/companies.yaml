@@ -11,6 +11,39 @@
     transfer_lcas: 769
     median_wage: 167500
     h1b_dependent: 'no'
+- name: Google
+  ats: google
+  slug: google
+  tier: 1
+  h1b:
+    rank: 2
+    lca_count: 7620
+    ai_lcas: 278
+    transfer_lcas: 1100
+    median_wage: 200000
+    h1b_dependent: 'no'
+- name: Microsoft
+  ats: microsoft
+  slug: microsoft
+  tier: 1
+  h1b:
+    rank: 4
+    lca_count: 5269
+    ai_lcas: 169
+    transfer_lcas: 1163
+    median_wage: 178135
+    h1b_dependent: 'no'
+- name: Apple
+  ats: apple
+  slug: apple
+  tier: 1
+  h1b:
+    rank: 3
+    lca_count: 4058
+    ai_lcas: 656
+    transfer_lcas: 750
+    median_wage: 181100
+    h1b_dependent: 'no'
 - name: Anthropic
   ats: greenhouse
   slug: anthropic

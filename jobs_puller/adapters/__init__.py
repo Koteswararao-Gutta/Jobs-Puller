@@ -3,7 +3,7 @@
 `title_ok(title) -> bool` lets adapters that need one request per job (Workday,
 SmartRecruiters) skip detail calls for titles that can never match.
 """
-from . import amazon, ashby, greenhouse, lever, smartrecruiters, workday
+from . import amazon, apple, ashby, google, greenhouse, lever, microsoft, smartrecruiters, workday
 
 ADAPTERS = {
     "greenhouse": greenhouse.fetch,
@@ -12,4 +12,7 @@ ADAPTERS = {
     "workday": workday.fetch,
     "smartrecruiters": smartrecruiters.fetch,
     "amazon": amazon.fetch,
+    "google": google.fetch,
+    "microsoft": microsoft.fetch,
+    "apple": apple.fetch,
 }
