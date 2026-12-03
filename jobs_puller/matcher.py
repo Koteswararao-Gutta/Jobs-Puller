@@ -144,6 +144,12 @@ class Matcher:
         if age is not None and age <= 7:
             pts += 3
             why.append("fresh")
+        elif age is not None and age > 180:
+            pts -= 10
+            why.append("stale:180d")
+        elif age is not None and age > 90:
+            pts -= 5
+            why.append("stale:90d")
 
         job.clouds = [k for k, p in self.clouds.items() if p.search(text)]
         job.score, job.score_reasons = max(0, min(100, pts)), why

@@ -16,7 +16,7 @@ STATES = {
     "WI": "wisconsin", "WY": "wyoming", "DC": "district of columbia",
 }
 CITIES = [
-    "san francisco", "sf bay", "bay area", "new york", "nyc", "seattle", "austin", "boston", "los angeles",
+    "san francisco", "sf", "sf bay", "bay area", "new york", "nyc", "seattle", "austin", "boston", "los angeles",
     "san jose", "palo alto", "mountain view", "sunnyvale", "menlo park", "redwood city", "san mateo",
     "santa clara", "cupertino", "san diego", "chicago", "denver", "boulder", "atlanta", "dallas", "houston",
     "phoenix", "tempe", "scottsdale", "chandler", "miami", "washington dc", "washington, d.c", "arlington",
@@ -34,14 +34,17 @@ NON_US = [
     "mumbai", "delhi", "gurgaon", "gurugram", "noida", "chennai", "singapore", "japan", "tokyo", "korea",
     "seoul", "china", "beijing", "shanghai", "hong kong", "taiwan", "taipei", "australia", "sydney",
     "melbourne", "new zealand", "philippines", "manila", "vietnam", "indonesia", "malaysia", "thailand",
-    "uae", "dubai", "saudi", "egypt", "nigeria", "kenya", "south africa", "emea", "apac", "latam", "europe",
+    "uae", "dubai", "croatia", "hrv", "zagreb", "kuwait", "qatar", "doha", "serbia", "belgrade", "greece", "athens", "hungary", "budapest", "ukraine", "kyiv", "turkey", "istanbul", "estonia", "lithuania", "latvia", "bulgaria", "sofia", "pakistan", "bangladesh", "sri lanka", "costa rica", "peru", "uruguay", "munchen", "münchen", "zürich", "bayern", "japan", "東京", "remote germany", "apj", "anz", "saudi", "egypt", "nigeria", "kenya", "south africa", "emea", "apac", "latam", "europe",
 ]
 _ABBR = re.compile(r"(?:,|\s-|\()\s*(" + "|".join(STATES) + r")\b(?!\.\w)")
-_US = re.compile(r"\b(united states|usa|u\.s\.a?\.?|us|america|nationwide)\b", re.I)
+_US = re.compile(r"(?<![a-z0-9])(united states|usa|u\.s\.a\.?|u\.s\.?|us|america|nationwide)(?![a-z0-9])", re.I)
 _STATE_NAMES = re.compile(r"\b(" + "|".join(STATES.values()) + r")\b", re.I)
 _CITIES = re.compile(r"\b(" + "|".join(re.escape(c) for c in CITIES) + r")\b", re.I)
 _NON_US = re.compile(r"\b(" + "|".join(re.escape(c) for c in NON_US) + r")\b", re.I)
 _REMOTE = re.compile(r"\b(remote|anywhere|distributed|work from home|wfh)\b", re.I)
+
+
+_CODE = re.compile(r"^[A-Z]{2,4}$")   # bare country / region codes, e.g. "GB", "DE", "HRV", "APJ"
 
 
 def classify_one(loc: str) -> str:
@@ -49,6 +52,8 @@ def classify_one(loc: str) -> str:
     s = loc.strip()
     if not s:
         return "unknown"
+    if _CODE.match(s):
+        return "us" if s in STATES or s in {"US", "USA", "NYC", "SF", "SFO", "LA", "SEA", "ATL", "BOS", "CHI"} else "non_us"
     strong_us = bool(_US.search(s) or _STATE_NAMES.search(s) or _CITIES.search(s))
     us = strong_us or bool(_ABBR.search(s))
     non = bool(_NON_US.search(s))
@@ -66,9 +71,9 @@ def classify(country: str, locations: list[str]) -> str:
     kinds = {classify_one(x) for x in locations if x}
     if "us" in kinds:
         return "us"
-    if country and country.upper() not in {"US", "USA"} and not kinds - {"non_us", "remote", "unknown"}:
-        return "non_us" if "remote" not in kinds else "unknown"
-    if kinds == {"non_us"}:
+    # No US location at all: any named foreign place (or a foreign country field) makes it non-US.
+    # "Remote" plus "London" is a UK remote job. Only bare "Remote"/"Global" stays unknown.
+    if "non_us" in kinds or (country and country.upper() not in {"US", "USA"}):
         return "non_us"
     return "unknown"
 

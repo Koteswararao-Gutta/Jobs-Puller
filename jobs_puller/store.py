@@ -19,6 +19,7 @@ from .models import Job
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS jobs (
   job_id TEXT PRIMARY KEY,
+  dup_key TEXT,
   seq INTEGER NOT NULL,
   source TEXT NOT NULL, source_id TEXT NOT NULL, company_key TEXT NOT NULL,
   company TEXT, title TEXT, apply_url TEXT, job_url TEXT,
@@ -47,7 +48,7 @@ CREATE TABLE IF NOT EXISTS runs (
 );
 """
 
-_COLS = ["job_id", "seq", "source", "source_id", "company_key", "company", "title", "apply_url", "job_url",
+_COLS = ["job_id", "dup_key", "seq", "source", "source_id", "company_key", "company", "title", "apply_url", "job_url",
          "location", "locations", "country", "workplace", "employment_type", "department", "posted_at",
          "updated_at", "salary_min", "salary_max", "salary_currency", "description", "company_tier", "h1b",
          "score", "score_reasons", "sponsorship", "sponsorship_evidence", "clouds", "min_years", "seniority",
@@ -65,6 +66,10 @@ class Store:
         self.db = sqlite3.connect(path)
         self.db.row_factory = sqlite3.Row
         self.db.executescript(SCHEMA)
+        cols = {r[1] for r in self.db.execute("PRAGMA table_info(jobs)")}
+        if "dup_key" not in cols:          # migrate databases created before dup_key existed
+            self.db.execute("ALTER TABLE jobs ADD COLUMN dup_key TEXT")
+        self.db.execute("CREATE INDEX IF NOT EXISTS jobs_dup ON jobs(dup_key)")
 
     def close(self):
         self.db.commit()

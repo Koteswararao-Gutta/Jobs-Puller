@@ -57,7 +57,16 @@ class Job:
         raw = f"{self.source}|{self.company_key}|{self.source_id}"
         return hashlib.sha1(raw.encode()).hexdigest()[:16]
 
+    @property
+    def dup_key(self) -> str:
+        """Same company + title + location. Big companies post many identical requisitions;
+        the applier should apply once per dup_key."""
+        norm = lambda s: " ".join((s or "").lower().split())  # noqa: E731
+        raw = f"{norm(self.company)}|{norm(self.title)}|{norm(self.location)}"
+        return hashlib.sha1(raw.encode()).hexdigest()[:16]
+
     def to_dict(self) -> dict:
         d = asdict(self)
         d["job_id"] = self.job_id
+        d["dup_key"] = self.dup_key
         return d

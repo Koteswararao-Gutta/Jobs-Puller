@@ -62,6 +62,9 @@ def test_sponsorship(m, text, flag):
     ("Bangalore, IN", "non_us"),
     ("London, United Kingdom", "non_us"),
     ("Remote", "remote"),
+    ("Remote U.S.", "us"),
+    ("Remote in the U.S.", "us"),
+    ("SF Office", "us"),
     ("", "unknown"),
 ])
 def test_location_one(loc, kind):
@@ -113,3 +116,26 @@ def test_keyword_word_boundaries(m):
 
 def test_job_id_stable():
     assert _job().job_id == _job(title="changed").job_id
+
+
+def test_location_country_codes_and_mixed():
+    assert classify("", ["London, UK", "GB"]) == "non_us"
+    assert classify("", ["Zürich, CH", "CH"]) == "non_us"
+    assert classify("", ["Distributed", "München, Bayern, Germany", "Remote Germany"]) == "non_us"
+    assert classify("", ["Remote (Singapore)", "APJ"]) == "non_us"
+    assert classify("", ["San Francisco, CA", "US"]) == "us"
+    assert classify("", ["Remote, Global"]) == "unknown"
+    assert classify("", ["New York, NY", "London, UK"]) == "us"
+    assert classify("", ["NYC"]) == "us" and classify("", ["SF", "GB"]) == "us"
+
+
+def test_dup_key_groups_identical_reqs():
+    a = _job(source_id="1", title="Senior Software Engineer", location="Redmond, WA")
+    b = _job(source_id="2", title="Senior  software engineer", location="Redmond, WA")
+    assert a.job_id != b.job_id and a.dup_key == b.dup_key
+
+
+def test_stale_postings_score_lower(m):
+    fresh = m.score(_job(posted_at="2026-12-01T00:00:00Z"))
+    old = m.score(_job(posted_at="2025-01-01T00:00:00Z"))
+    assert old.score < fresh.score

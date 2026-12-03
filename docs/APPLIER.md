@@ -21,6 +21,7 @@ WHERE seq > :cursor
   AND status = 'open'
   AND sponsorship != 'blocked'
 ORDER BY score DESC;
+-- then keep the first row per dup_key
 ```
 
 After processing, set `cursor = MAX(seq)` from the rows you read.
@@ -36,6 +37,7 @@ SELECT status FROM jobs WHERE job_id = :job_id;   -- 'open' | 'closed'
 | Column | Meaning |
 |---|---|
 | `job_id` | Stable id: hash of source, company and the ATS's own id. Use it as your key. |
+| `dup_key` | Same for jobs with the same company, title and location. Big companies post many identical openings (Oracle lists one Nashville role 19 times), so apply once per `dup_key`. |
 | `seq` | Increasing integer, assigned when a job is first seen or reopens. Use it as your cursor. |
 | `source` | greenhouse, lever, ashby, workday, smartrecruiters, amazon, google, microsoft, apple, oracle_hcm |
 | `apply_url` | Where to apply (the ATS application page when it has one) |
