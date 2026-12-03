@@ -32,3 +32,11 @@ def test_close_is_per_company(tmp_path):
     s.upsert([_job(1, "greenhouse:x"), _job(2, "lever:y")], "t1")
     assert s.close_missing("greenhouse:x", set(), "t2") == [_job(1).job_id]
     assert {r["status"] for r in s.rows("company_key='lever:y'")} == {"open"}
+
+
+def test_gathered_marks_partial():
+    from jobs_puller.models import gathered
+    ok = gathered([_job(1), _job(2)])
+    part = gathered([_job(1), RuntimeError("x")])
+    assert not getattr(ok, "incomplete", False)
+    assert part.incomplete and part.failed == 1 and len(part) == 1

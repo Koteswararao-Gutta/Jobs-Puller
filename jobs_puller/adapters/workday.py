@@ -8,7 +8,7 @@ from __future__ import annotations
 import asyncio
 import logging
 
-from ..models import Company, Job
+from ..models import Company, Job, gathered
 from ..text import html_to_text
 
 log = logging.getLogger(__name__)
@@ -74,4 +74,4 @@ async def fetch(http, c: Company, title_ok=None) -> list[Job]:
         )
 
     results = await asyncio.gather(*(detail(k, v) for k, v in paths.items()), return_exceptions=True)
-    return [r for r in results if isinstance(r, Job)]
+    return gathered(results)

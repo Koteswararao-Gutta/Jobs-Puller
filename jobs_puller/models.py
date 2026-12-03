@@ -70,3 +70,20 @@ class Job:
         d["job_id"] = self.job_id
         d["dup_key"] = self.dup_key
         return d
+
+
+class Partial(list):
+    """Adapter result where some per-job detail requests failed. The run updates these
+    jobs but does not close the company's missing ones, since they may only have failed."""
+    incomplete = True
+
+
+def gathered(results: list) -> list:
+    """Turn asyncio.gather(..., return_exceptions=True) output into a job list,
+    marked Partial if anything failed."""
+    jobs = [r for r in results if isinstance(r, Job)]
+    if any(isinstance(r, BaseException) for r in results):
+        out = Partial(jobs)
+        out.failed = sum(isinstance(r, BaseException) for r in results)
+        return out
+    return jobs

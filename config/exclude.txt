@@ -20,3 +20,4 @@ greenhouse:bold
 greenhouse:spotter
 greenhouse:hark
 smartrecruiters:uber
+greenhouse:shein

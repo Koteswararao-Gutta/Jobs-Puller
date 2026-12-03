@@ -10,7 +10,7 @@ import json
 import re
 from urllib.parse import urlencode
 
-from ..models import Company, Job
+from ..models import Company, Job, gathered
 
 BASE = "https://jobs.apple.com/en-us"
 QUERIES = ["machine learning", "AI engineer", "generative AI", "LLM", "MLOps"]
@@ -68,4 +68,4 @@ async def fetch(http, c: Company, title_ok=None) -> list[Job]:
         )
 
     results = await asyncio.gather(*(detail(k, v) for k, v in hits.items()), return_exceptions=True)
-    return [r for r in results if isinstance(r, Job)]
+    return gathered(results)

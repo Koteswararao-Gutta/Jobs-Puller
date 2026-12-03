@@ -4253,17 +4253,6 @@
     transfer_lcas: 5
     median_wage: 140000
     h1b_dependent: 'no'
-- name: Shein Technology
-  ats: greenhouse
-  slug: shein
-  tier: 2
-  h1b:
-    rank: 1588
-    lca_count: 19
-    ai_lcas: 1
-    transfer_lcas: 6
-    median_wage: 145000
-    h1b_dependent: 'no'
 - name: Envoy
   ats: ashby
   slug: envoy

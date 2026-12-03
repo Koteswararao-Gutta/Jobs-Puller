@@ -34,7 +34,7 @@ NON_US = [
     "mumbai", "delhi", "gurgaon", "gurugram", "noida", "chennai", "singapore", "japan", "tokyo", "korea",
     "seoul", "china", "beijing", "shanghai", "hong kong", "taiwan", "taipei", "australia", "sydney",
     "melbourne", "new zealand", "philippines", "manila", "vietnam", "indonesia", "malaysia", "thailand",
-    "uae", "dubai", "croatia", "hrv", "zagreb", "kuwait", "qatar", "doha", "serbia", "belgrade", "greece", "athens", "hungary", "budapest", "ukraine", "kyiv", "turkey", "istanbul", "estonia", "lithuania", "latvia", "bulgaria", "sofia", "pakistan", "bangladesh", "sri lanka", "costa rica", "peru", "uruguay", "munchen", "münchen", "zürich", "bayern", "japan", "東京", "remote germany", "apj", "anz", "saudi", "egypt", "nigeria", "kenya", "south africa", "emea", "apac", "latam", "europe",
+    "uae", "dubai", "croatia", "hrv", "zagreb", "kuwait", "qatar", "doha", "serbia", "belgrade", "greece", "athens", "hungary", "budapest", "ukraine", "kyiv", "turkey", "istanbul", "estonia", "lithuania", "latvia", "bulgaria", "sofia", "pakistan", "bangladesh", "sri lanka", "costa rica", "peru", "uruguay", "munchen", "münchen", "zürich", "bayern", "japan", "東京", "remote germany", "apj", "anz", "cyprus", "ind", "mohali", "amer", "saudi", "egypt", "nigeria", "kenya", "south africa", "emea", "apac", "latam", "europe",
 ]
 _ABBR = re.compile(r"(?:,|\s-|\()\s*(" + "|".join(STATES) + r")\b(?!\.\w)")
 _US = re.compile(r"(?<![a-z0-9])(united states|usa|u\.s\.a\.?|u\.s\.?|us|america|nationwide)(?![a-z0-9])", re.I)
@@ -52,6 +52,8 @@ def classify_one(loc: str) -> str:
     s = loc.strip()
     if not s:
         return "unknown"
+    if re.search(r"[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]", s):   # Japanese, Chinese, Korean script
+        return "non_us"
     if _CODE.match(s):
         return "us" if s in STATES or s in {"US", "USA", "NYC", "SF", "SFO", "LA", "SEA", "ATL", "BOS", "CHI"} else "non_us"
     strong_us = bool(_US.search(s) or _STATE_NAMES.search(s) or _CITIES.search(s))

@@ -63,6 +63,8 @@ def test_sponsorship(m, text, flag):
     ("London, United Kingdom", "non_us"),
     ("Remote", "remote"),
     ("Remote U.S.", "us"),
+    ("東京都中央区", "non_us"),
+    ("Mohali, IND", "non_us"),
     ("Remote in the U.S.", "us"),
     ("SF Office", "us"),
     ("", "unknown"),

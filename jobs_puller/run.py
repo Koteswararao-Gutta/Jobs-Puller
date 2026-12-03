@@ -80,6 +80,13 @@ def run(companies_path="config/companies.yaml", profile_path="config/profile.yam
             errors.append({"company": c.name, "ats": c.ats, "error": err})
             store.company_result(c.key, c.name, c.ats, ts, None, None, err)
             continue
+        prev_open = store.db.execute("SELECT COUNT(*) FROM jobs WHERE company_key=? AND status='open'",
+                                     (c.key,)).fetchone()[0]
+        if not raw and prev_open >= 5:
+            err = f"board returned 0 jobs but {prev_open} were open last run; not closing them"
+            errors.append({"company": c.name, "ats": c.ats, "error": err})
+            store.company_result(c.key, c.name, c.ats, ts, 0, 0, err)
+            continue
         matched: dict[str, Job] = {}
         for j in raw:
             j.company_key, j.company_tier, j.h1b = c.key, c.tier, c.h1b
@@ -88,7 +95,11 @@ def run(companies_path="config/companies.yaml", profile_path="config/profile.yam
         n, r = store.upsert(list(matched.values()), ts)
         new_ids += n
         reopened_ids += r
-        closed_ids += store.close_missing(c.key, set(matched), ts)
+        if getattr(raw, "incomplete", False):
+            errors.append({"company": c.name, "ats": c.ats,
+                           "error": f"{raw.failed} job detail requests failed; skipped closing missing jobs"})
+        else:
+            closed_ids += store.close_missing(c.key, set(matched), ts)
         store.company_result(c.key, c.name, c.ats, ts, len(raw), len(matched), None)
         per_source[c.ats] += len(matched)
     store.prune()
