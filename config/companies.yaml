@@ -1712,17 +1712,6 @@
     transfer_lcas: 4
     median_wage: 530000
     h1b_dependent: 'no'
-- name: Servicenow
-  ats: smartrecruiters
-  slug: servicenow
-  tier: 1
-  h1b:
-    rank: 63
-    lca_count: 506
-    ai_lcas: 50
-    transfer_lcas: 101
-    median_wage: 153524
-    h1b_dependent: 'no'
 - name: Wayve Technologies
   ats: ashby
   slug: wayve
@@ -2174,6 +2163,17 @@
     transfer_lcas: 3
     median_wage: 218000
     h1b_dependent: 'no'
+- name: Billgo
+  ats: ashby
+  slug: billgo
+  tier: 2
+  h1b:
+    rank: 369
+    lca_count: 8
+    ai_lcas: 4
+    transfer_lcas: 7
+    median_wage: 165995
+    h1b_dependent: 'no'
 - name: Qualified Health Pbc
   ats: ashby
   slug: qualified-health-pbc
@@ -2186,7 +2186,7 @@
     median_wage: 188000
     h1b_dependent: 'no'
 - name: Guild Ai
-  ats: greenhouse
+  ats: ashby
   slug: guild
   tier: 2
   h1b:
@@ -2195,17 +2195,6 @@
     ai_lcas: 1
     transfer_lcas: 3
     median_wage: 300000
-    h1b_dependent: 'no'
-- name: Stitch Fix
-  ats: greenhouse
-  slug: stitchfix
-  tier: 2
-  h1b:
-    rank: 403
-    lca_count: 11
-    ai_lcas: 3
-    transfer_lcas: 4
-    median_wage: 234600
     h1b_dependent: 'no'
 - name: Servicetitan
   ats: smartrecruiters
@@ -2230,8 +2219,8 @@
     median_wage: 225000
     h1b_dependent: 'no'
 - name: Zeta Global
-  ats: greenhouse
-  slug: zetaglobal
+  ats: lever
+  slug: zeta
   tier: 2
   h1b:
     rank: 424
@@ -2272,17 +2261,6 @@
     ai_lcas: 3
     transfer_lcas: 6
     median_wage: 195000
-    h1b_dependent: 'no'
-- name: Natera
-  ats: greenhouse
-  slug: natera
-  tier: 2
-  h1b:
-    rank: 447
-    lca_count: 44
-    ai_lcas: 8
-    transfer_lcas: 18
-    median_wage: 137862
     h1b_dependent: 'no'
 - name: Webai
   ats: ashby
@@ -3087,28 +3065,6 @@
     transfer_lcas: 186
     median_wage: 125028
     h1b_dependent: 'yes'
-- name: Sonatus
-  ats: greenhouse
-  slug: sonatus
-  tier: 2
-  h1b:
-    rank: 841
-    lca_count: 21
-    ai_lcas: 2
-    transfer_lcas: 10
-    median_wage: 166000
-    h1b_dependent: 'no'
-- name: Devrev
-  ats: greenhouse
-  slug: devrev
-  tier: 2
-  h1b:
-    rank: 847
-    lca_count: 7
-    ai_lcas: 3
-    transfer_lcas: 2
-    median_wage: 150000
-    h1b_dependent: 'no'
 - name: Ziprecruiter
   ats: greenhouse
   slug: ziprecruiter
@@ -3472,17 +3428,6 @@
     transfer_lcas: 4
     median_wage: 205000
     h1b_dependent: 'no'
-- name: Balbix
-  ats: lever
-  slug: balbix
-  tier: 2
-  h1b:
-    rank: 1018
-    lca_count: 8
-    ai_lcas: 4
-    transfer_lcas: 0
-    median_wage: 123853
-    h1b_dependent: 'no'
 - name: Mapbox
   ats: ashby
   slug: mapbox
@@ -3758,17 +3703,6 @@
     transfer_lcas: 0
     median_wage: 300000
     h1b_dependent: 'no'
-- name: Yieldmo
-  ats: greenhouse
-  slug: yieldmo
-  tier: 2
-  h1b:
-    rank: 1228
-    lca_count: 5
-    ai_lcas: 1
-    transfer_lcas: 0
-    median_wage: 245000
-    h1b_dependent: 'no'
 - name: Bolster
   ats: lever
   slug: bolster
@@ -3813,17 +3747,6 @@
     transfer_lcas: 2
     median_wage: 120998
     h1b_dependent: 'no'
-- name: Altruist
-  ats: greenhouse
-  slug: altruist
-  tier: 2
-  h1b:
-    rank: 1250
-    lca_count: 15
-    ai_lcas: 0
-    transfer_lcas: 4
-    median_wage: 220000
-    h1b_dependent: 'no'
 - name: Dyna Robotics
   ats: ashby
   slug: dyna-robotics
@@ -3846,17 +3769,6 @@
     transfer_lcas: 0
     median_wage: 182500
     h1b_dependent: 'no'
-- name: Viant Technology
-  ats: greenhouse
-  slug: vianttechnology
-  tier: 2
-  h1b:
-    rank: 1254
-    lca_count: 22
-    ai_lcas: 0
-    transfer_lcas: 9
-    median_wage: 180000
-    h1b_dependent: 'no'
 - name: Armadin
   ats: ashby
   slug: armadin
@@ -3867,17 +3779,6 @@
     ai_lcas: 0
     transfer_lcas: 9
     median_wage: 200000
-    h1b_dependent: 'no'
-- name: Stack Av
-  ats: greenhouse
-  slug: stackav
-  tier: 2
-  h1b:
-    rank: 1286
-    lca_count: 20
-    ai_lcas: 0
-    transfer_lcas: 6
-    median_wage: 194796
     h1b_dependent: 'no'
 - name: Sciforium
   ats: ashby
@@ -4374,17 +4275,6 @@
     transfer_lcas: 2
     median_wage: 150510
     h1b_dependent: 'no'
-- name: Ixl Learning
-  ats: greenhouse
-  slug: ixllearning
-  tier: 2
-  h1b:
-    rank: 1670
-    lca_count: 30
-    ai_lcas: 0
-    transfer_lcas: 4
-    median_wage: 158318
-    h1b_dependent: 'no'
 - name: Meter
   ats: ashby
   slug: meter
@@ -4417,28 +4307,6 @@
     ai_lcas: 0
     transfer_lcas: 6
     median_wage: 215000
-    h1b_dependent: 'no'
-- name: Appian
-  ats: greenhouse
-  slug: appian
-  tier: 2
-  h1b:
-    rank: 1717
-    lca_count: 27
-    ai_lcas: 0
-    transfer_lcas: 4
-    median_wage: 160000
-    h1b_dependent: 'no'
-- name: Doximity
-  ats: greenhouse
-  slug: doximity
-  tier: 2
-  h1b:
-    rank: 1728
-    lca_count: 6
-    ai_lcas: 2
-    transfer_lcas: 0
-    median_wage: 148500
     h1b_dependent: 'no'
 - name: Activehours
   ats: smartrecruiters
