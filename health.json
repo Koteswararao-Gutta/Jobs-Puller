@@ -1,0 +1,32 @@
+{
+ "started": "2026-12-05T11:59:56+00:00",
+ "seconds": 217.7,
+ "companies": 449,
+ "companies_failed": 1,
+ "matched_this_run": 3140,
+ "new": 1,
+ "reopened": 3,
+ "closed": 7,
+ "by_source": {
+  "amazon": 467,
+  "google": 191,
+  "microsoft": 114,
+  "apple": 328,
+  "oracle_hcm": 253,
+  "greenhouse": 1090,
+  "ashby": 592,
+  "lever": 86,
+  "smartrecruiters": 19
+ },
+ "http": {
+  "requests": 2178,
+  "retries": 8
+ },
+ "errors": [
+  {
+   "company": "Abnormal Security",
+   "ats": "greenhouse",
+   "error": "FetchError: 404 https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs?content=true"
+  }
+ ]
+}
