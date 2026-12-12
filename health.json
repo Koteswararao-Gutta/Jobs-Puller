@@ -1,0 +1,42 @@
+{
+ "started": "2026-12-12T05:54:55+00:00",
+ "seconds": 157.7,
+ "companies": 449,
+ "companies_failed": 3,
+ "matched_this_run": 3094,
+ "new": 60,
+ "reopened": 9,
+ "closed": 73,
+ "by_source": {
+  "amazon": 481,
+  "google": 181,
+  "microsoft": 106,
+  "apple": 334,
+  "oracle_hcm": 245,
+  "greenhouse": 1050,
+  "ashby": 593,
+  "lever": 79,
+  "smartrecruiters": 25
+ },
+ "http": {
+  "requests": 2145,
+  "retries": 8
+ },
+ "errors": [
+  {
+   "company": "Abnormal Security",
+   "ats": "greenhouse",
+   "error": "FetchError: 404 https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs?content=true"
+  },
+  {
+   "company": "Cribl",
+   "ats": "greenhouse",
+   "error": "FetchError: 404 https://boards-api.greenhouse.io/v1/boards/cribl/jobs?content=true"
+  },
+  {
+   "company": "Drivewealth Technologies",
+   "ats": "greenhouse",
+   "error": "FetchError: 404 https://boards-api.greenhouse.io/v1/boards/drivewealth/jobs?content=true"
+  }
+ ]
+}
